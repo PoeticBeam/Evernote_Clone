@@ -309,7 +309,7 @@ p {
 }
 
 .section3 {
-    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/v11-dark-2.png");
+    background-image: url("/Image/v11-dark-2.png");
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
@@ -354,11 +354,11 @@ p {
 }
 
 .section4 {
-    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-2.svg");
+    background-image: url("/Image/shape-2.svg");
 }
 
 .section7 {
-    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-5.svg");
+    background-image: url("/Image/shape-5.svg");
 }
 
 .section4, .section7 p a:hover {
@@ -421,11 +421,11 @@ p {
 }
 
 .section5 {
-        background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-4.svg");
+        background-image: url("/Image/shape-4.svg");
 }
 
 .section8 {
-        background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-1.svg");
+        background-image: url("/Image/shape-1.svg");
 }
 
 .section5, .section8 p a:hover {
