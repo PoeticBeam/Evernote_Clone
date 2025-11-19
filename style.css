@@ -1,0 +1,561 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    background-color: #faf7f2;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    align-items: center;
+    padding-left: 14px;
+    padding-right: 120px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    justify-content: space-between;
+}
+
+/* Navbar links */
+.navbar a {
+  float: left;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.logo {
+    padding-top: 10px;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown a:link {
+  color: black;
+  padding: 5px 10px;
+  text-decoration: none;
+  font-size: 18px;
+  text-align: left;
+  border: 0px;
+  border-radius: 5px;
+}
+
+.dropdown a:visited {
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-column a:hover {
+  background-color: rgba(255, 254, 254, 0.676);
+}
+
+.dropdown-column a:active {
+  background-color: rgba(255, 254, 254, 0.676);
+}
+
+/* Dropdown content -- hidden by default */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -300px;
+    background-color: #faf7f2;
+    width: 1000px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1001;
+    /*padding: 10px 0;*/
+    margin-top: 2px;
+    justify-content: space-around;
+}
+
+/* Show the dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+.dropdown > .button7::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+.dropdown h6 {
+    font-size: 12px;
+    color: #9d9d9d;
+    padding: 0px 10px;
+    padding-bottom: 25px;
+}
+
+.dropdown-column {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 10px;
+    padding-bottom: 50px;
+    min-width: 150px;
+}
+
+
+.body {
+    margin: 0%;
+    margin-top: 2px;
+    padding-top: 100px;                 
+    background-color: #faf7f2;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    padding: 50px;
+    margin: auto;
+    padding-bottom: 0%;
+    background-color: #f5efe6;
+    border-radius: 2%;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.hero p a:hover {
+    color: #00a82d;
+}
+
+.button1 {
+    display: inline-block;
+    padding: 14px 40px;
+    font-size: 20px;
+    color: white;
+    background-color: #000000;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button1:hover {
+    background-color: #00a82d;
+}
+
+.button2 {
+    display: inline-block;
+    padding: 14px 40px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    background-color: #94e02f;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button2:hover {
+    background-color: #00a82d;
+}
+
+.button3 {
+    display: inline-block;
+    width: 200px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(178, 177, 177);
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.button4 {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(178, 177, 177);
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.button3:hover {
+    color: white;
+    background-color: black;
+}
+
+.button4:hover {
+    color: white;
+    background-color: black;
+}
+
+.button5 {
+    display: inline-block;
+    padding: 14px 40px;
+    font-size: 20px;
+    color: black;
+    border: 1px solid rgb(148, 148, 148);
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button5:hover {
+    background-color: black;
+    color: white;
+}
+
+.button5:hover {
+    background-color: black;
+    color: white;
+}
+
+.button6 {
+    display: inline-block;
+    padding: 14px 40px;
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button7 {
+    display: inline-block;
+    padding: 14px 40px;
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button7:hover, .button6:hover {
+    border: 0px;
+    border-radius: 5px;
+    background-color: rgba(255, 254, 254, 0.676);
+}
+
+h1 {
+    font-size: 50px;
+    color: #141414;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 45px;
+    font-weight: normal;
+    color: #141414;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+h4 {
+    font-size: 22px;
+    font-weight: normal;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #262626;
+    margin-bottom: 20px;
+}
+
+h6 {
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #262626;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #262626;
+    margin-bottom: 20px;
+}
+
+.section2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: auto;
+    padding-bottom: 5%;
+    /* margin: auto; */
+    justify-content: center;
+}
+
+.all-cards {
+    display: flex;
+    flex-direction: row; /*default*/
+    justify-content: center; /* center cards horizontally */
+    gap: 20px; /* spacing between cards */
+    flex-wrap: wrap; /* allow wrapping of cards */
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 200px;
+    text-align: left;
+}
+
+.section3 {
+    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/v11-dark-2.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: auto;
+    padding-bottom: 10%;
+    padding-top: 10%;
+    /* margin: auto; */
+    justify-content: center;
+
+    h2 {
+        color: white;
+    }
+
+    h4 {
+        color: #fdfcfc;
+    }
+}
+
+.section4, .section7 {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 90%;
+    padding: 50px;
+    margin: 3% auto;
+    /*padding-bottom: 0%;*/
+    background-color: #f5efe6;
+    background-repeat: no-repeat;
+    /*background-position: left top; not needed since relative positioning used*/
+    background-position-x: -20%;
+    background-position-y: -45%;
+    background-size: 40%;
+    border: 1px solid #ecebeb;
+    border-radius: 2%;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.section4 {
+    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-2.svg");
+}
+
+.section7 {
+    background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-5.svg");
+}
+
+.section4, .section7 p a:hover {
+    color: #00a82d;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between; /* Distributes space between items */
+  gap: 20px; /* Adds a 20px gap between columns */
+  padding: 60px 40px; /* Add padding around the container */
+
+}
+
+.column {
+  flex: 1; /* Allows columns to grow and shrink proportionally */
+}
+
+.text-highlight {
+    color: black; 
+    padding: 4px 12px; /* Adds space around the text */
+    border-radius: 20px; 
+    display: inline-block; /* Ensures padding wraps nicely around text */
+}
+
+.highlight1 {
+    background-color: #fad0f6;
+}
+
+.highlight2 {
+    background-color: #ffa24d;
+}
+
+.highlight3 {
+    background-color: #ffd919;
+}
+
+.highlight4 {
+    background-color: #94e130;
+}
+
+.section5, .section8 {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 90%;
+    padding: 50px;
+    margin: 6% auto;
+    /*padding-bottom: 0%;*/
+    background-color: #f5efe6;
+    background-repeat: no-repeat;
+    background-position-x: 120%;
+    background-position-y: -60%;
+    background-size: 40%;
+    border: 1px solid #ecebeb;
+    border-radius: 2%;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.section5 {
+        background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-4.svg");
+}
+
+.section8 {
+        background-image: url("C:/Users/Chieftain/Documents/School/LPI Hub/Evernote/Image/shape-1.svg");
+}
+
+.section5, .section8 p a:hover {
+    color: #00a82d;
+}
+
+.section6 {
+    background-color: #f5efe6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: auto;
+    padding-bottom: 0%;
+    padding-top: 3%;
+    justify-content: center;
+}
+
+.section9 {
+    /*display: flex;
+    flex-direction: column;*/
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    /*padding: auto;*/
+    padding-bottom: 5%;
+    /* margin: auto; */
+    justify-content: center;
+}
+
+.card2 {
+    height: auto;  
+    background-color: white;
+    border-radius: 2%;
+    padding: 20px;
+    max-width: 300px;
+    text-align: left;
+}
+
+#top-text {
+    font-size: xx-small;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 100px;
+    padding: 10px 50px;
+
+    align-items: baseline;
+    text-align: left;
+    width: 85%;
+    padding-bottom: 5%;
+}
+
+.footer h4 {
+        font-weight: bold;
+        padding: 0px 10px;
+}
+
+.footer-column1 {
+    display: flex; 
+    justify-content: space-between; /* Pushes items to opposite ends */
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 0px;
+    width: 100%;   
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-column2 {
+    flex: 1;
+}
+
+.footer a:link {
+  color: black;
+  padding: 15px 10px;
+  text-decoration: none;
+  font-size: 18px;
+  display: inline-block;
+  border: 0px;
+  border-radius: 5px;
+}
+
+.footer a:visited {
+  color: black;
+  text-decoration: none;
+}
+
+/*.footer-column1 a:hover {
+  background-color: transparent;
+}*/
+
+.footer-column2 a:hover, .footer-column3 a:hover {
+  background-color: rgba(255, 254, 254, 0.676);
+}
+
+.footer-column2 a:active, .footer-column3 a:active {
+  background-color: rgba(255, 254, 254, 0.676);
+}
+
+.footer-column3 {
+    text-align: justify;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.footer-column3 a:link {
+    font-size: 14px;
+    color: #858383;
+    display: inline-block;
+    margin: 2px 0;
+}
+
+.footer-column3 a:visited {
+    font-size: 14px;
+    color: #858383;
+    display: inline-block;
+    margin: 2px 0;
+}
+
+.footer-column3 p {
+    font-size: 14px;
+    color: #858383;
+    display: inline-block;
+    padding-right: 40%;
+}
